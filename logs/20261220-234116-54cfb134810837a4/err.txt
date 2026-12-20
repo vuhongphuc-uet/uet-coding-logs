@@ -1,0 +1,12 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8kusvh78\main.py", line 12, in <module>
+    print(tong_ngay)
+          ^^^^^^^^^
+NameError: name 'tong_ngay' is not defined. Did you mean: 'so_ngay'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gw0mtlhy\main.py", line 12, in <module>
+    print(tong_ngay)
+          ^^^^^^^^^
+NameError: name 'tong_ngay' is not defined. Did you mean: 'so_ngay'?

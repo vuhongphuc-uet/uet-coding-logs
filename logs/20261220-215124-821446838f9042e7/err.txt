@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ge8oya7q\main.py", line 8, in <module>
+    c.append(i)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-a4xqcyqa\main.py", line 6, in <module>
+    b.append(i)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0rs17sgw\main.py", line 8, in <module>
+    c.append(i)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f7kjrmpx\main.py", line 6, in <module>
+    b.append(i)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hrwrv9gb\main.py", line 8, in <module>
+    c.append(i)
+    ^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'append'. Did you mean to use a 'list' object?
